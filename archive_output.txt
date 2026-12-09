@@ -1,0 +1,4 @@
+nominal   100 s: Fig 3a t=97.3 s (445.5,284.0) TDEV 0.726 fs; Fig 3c t=96.4 s (344.5,984.0) MDEV 1.288e-17, equivalent 0.717 fs
+nominal  1000 s: Fig 3a t=963.7 s (520.0,204.0) TDEV 3.885 fs; Fig 3c t=963.5 s (468.5,1011.5) MDEV 6.919e-18, equivalent 3.849 fs
+nominal 10000 s: Fig 3a t=9696.9 s (595.0,243.0) TDEV 1.716 fs; Fig 3c t=9635.4 s (592.5,1149.0) MDEV 3.095e-19, equivalent 1.722 fs
+nominal 20000 s: Fig 3a t=19383.5 s (617.5,276.0) TDEV 0.859 fs; Fig 3c t=19332.6 s (630.0,1210.5) MDEV 7.712e-20, equivalent 0.861 fs

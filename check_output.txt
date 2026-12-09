@@ -1,0 +1,25 @@
+drift degree 0: shortest Walsh schedule 4 slots
+drift degree 1: shortest Walsh schedule 8 slots
+drift degree 2: shortest Walsh schedule 32 slots
+drift degree 3: shortest Walsh schedule 64 slots
+drift degree 4: shortest Walsh schedule 256 slots
+drift degree 5: shortest Walsh schedule 512 slots
+4 slots: 0 feasible time groups, 0 unlabelled partitions
+8 slots: 0 feasible time groups, 0 unlabelled partitions
+12 slots: 0 feasible time groups, 0 unlabelled partitions
+16 slots: 2 feasible time groups, 0 unlabelled partitions
+  all candidate groups: [(1, 7, 8, 14), (2, 4, 11, 13)]
+20 slots: 0 feasible time groups, 0 unlabelled partitions
+24 slots: 24 feasible time groups, 1 unlabelled partitions
+24-slot optimal cyclic switching: 28 012323130201013120232301
+24-slot midpoint noise multiplier 0.34733524
+24-slot cubic remainder prefactor 0.00343476
+24 full exposures: midpoint noise multiplier 0.34773079
+24 full exposures: cubic remainder prefactor 0.00346479
+independent per-slot noise multiplier, 32 slots: 0.29534755
+centred cubic Taylor remainder prefactor: 0.00304678
+three single-slot dropouts refitted exactly
+.12 fs loop Sagnac allowance: 73950.2 m², mean width on 113 km 0.654 m
+.15 fs over 10000 s: geopotential 0.001348 m²/s², height 0.137 mm
+illustrative residual systematic standard uncertainty 0.41400 fs
+combined standard uncertainty 0.54213 fs; with deterministic remainder .06 fs, 2u+.06=1.14425 fs

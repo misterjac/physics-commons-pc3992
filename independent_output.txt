@@ -1,0 +1,6 @@
+independent dynamic program, unlabelled covers at 4..24 slots: [0, 0, 0, 0, 0, 1]
+24 slots, correlated unit-noise standard uncertainty 0.567969
+22 slots, correlated unit-noise standard uncertainty 0.572336
+21 slots, correlated unit-noise standard uncertainty 0.580327
+24 finite exposures, white-noise midpoint multiplier 0.34773079
+common bias gauge and constant-offset invisibility verified
